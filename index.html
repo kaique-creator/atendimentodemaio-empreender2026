@@ -1,1 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Consultoria em Marketing Digital | Resultados Reais</title>
+    <meta name="description" content="Estratégias transparentes e baseadas em dados para escalar seu negócio. Sem promessas falsas, apenas resultados mensuráveis.">
+    <!-- Fontes seguras e otimizadas para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- CSS interno para garantir consistência e evitar dependências externas frágeis -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #1e293b;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* Container principal */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Tipografia segura */
+        h1, h2, h3 {
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: #0f172a;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #0f172a;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #1e293b;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #334155;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #3b82f6;
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+
+        .btn:hover {
+            background-color: #2563eb;
+            transform: translateY(-1px);
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background-color: #f8fafc;
+            border-color: #94a3b8;
+            transform: translateY(-1px);
+        }
+
+        /* Header */
+        .navbar {
+            padding: 1.25rem 0;
+            border-bottom: 1px solid #e2e8f0;
+            background-color: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0f172a;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: #3b82f6;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #334155;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #3b82f6;
+        }
+
+        /* Hero section */
+        .hero {
+            padding: 5rem 0 4rem;
+            background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+        }
+
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 0.875rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 30px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Seção de diferenciais */
+        .features {
+            padding: 5rem 0;
+            background-color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2.5rem;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            padding: 1.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.02);
+            border: 1px solid #eef2ff;
+            transition: all 0.2s;
+        }
+
+        .feature-card:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+        }
+
+        .feature-icon {
+            background-color: #eff6ff;
+            width: 48px;
+            height: 48px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+        }
+
+        /* Formulário seguro (sem coleta sensível além do necessário) */
+        .contact {
+            padding: 5rem 0;
+            background-color: #f8fafc;
+            border-radius: 2rem;
+            margin: 2rem 0;
+        }
+
+        .contact-card {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+            border: 1px solid #e2e8f0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #0f172a;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 1rem;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: 0.2s;
+            background-color: white;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+        }
+
+        .legal-note {
+            font-size: 0.75rem;
+            color: #64748b;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            padding: 3rem 0 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid #1e293b;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid #1e293b;
+            font-size: 0.8rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.25rem;
+            }
+            h2 {
+                font-size: 1.75rem;
+            }
+            .nav-flex {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                gap: 1.5rem;
+            }
+            .hero {
+                padding: 3rem 0;
+            }
+            .contact-card {
+                padding: 1.5rem;
+            }
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        /* Mensagens flash */
+        .alert {
+            padding: 1rem;
+            border-radius: 1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .alert-success {
+            background-color: #dcfce7;
+            color: #166534;
+            border-left: 4px solid #22c55e;
+        }
+        .alert-error {
+            background-color: #fee2e2;
+            color: #991b1b;
+            border-left: 4px solid #ef4444;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-flex">
+        <a href="#" class="logo">Result<span>Growth</span></a>
+        <div class="nav-links">
+            <a href="#features">Serviços</a>
+            <a href="#contact">Contato</a>
+            <a href="#privacy">Privacidade</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">Google Ads Partner ● White Hat</div>
+                <h1>Estratégias digitais que entregam ROI real</h1>
+                <p style="font-size: 1.125rem; margin-bottom: 2rem;">Sem promessas enganosas. Apenas dados, transparência e crescimento sustentável para o seu negócio. Campanhas otimizadas em conformidade com as políticas do Google.</p>
+                <a href="#contact" class="btn">Falar com especialista →</a>
+                <p style="margin-top: 1rem; font-size: 0.8rem;">✅ Sem taxas escondidas | ✅ Sem anúncios enganosos</p>
+            </div>
+            <div class="hero-image">
+                <svg width="380" height="280" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="60" y="120" width="280" height="140" rx="20" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+                    <rect x="90" y="150" width="220" height="20" rx="6" fill="#3B82F6" fill-opacity="0.3"/>
+                    <rect x="90" y="185" width="160" height="18" rx="6" fill="#60A5FA" fill-opacity="0.5"/>
+                    <rect x="90" y="218" width="200" height="18" rx="6" fill="#93C5FD" fill-opacity="0.4"/>
+                    <circle cx="130" cy="70" r="22" fill="#3B82F6" fill-opacity="0.2"/>
+                    <circle cx="130" cy="70" r="14" fill="#3B82F6"/>
+                    <path d="M270 80 L300 100 L280 120 L250 100 Z" fill="#2563EB" fill-opacity="0.7"/>
+                    <text x="140" y="280" fill="#475569" font-size="12" font-family="monospace">Dados reais · Performance consistente</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais / Features (white e seguro) -->
+    <section id="features" class="features">
+        <div class="container">
+            <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <h2>Publicidade digital sem surpresas</h2>
+                <p>Respeitamos as políticas do Google Ads e construímos campanhas de alta performance com base em melhores práticas.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3>Transparência total</h3>
+                    <p>Relatórios claros e acesso aos dados das campanhas. Você sabe exatamente onde cada real foi investido.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3>Conformidade Google Ads</h3>
+                    <p>Respeitamos políticas de destino, conteúdo e práticas proibidas. Zero risco de suspensão por anúncio enganoso.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/><path d="M12 8v4l2.5 2.5"/></svg>
+                    </div>
+                    <h3>Otimização contínua</h3>
+                    <p>Testes A/B, ajustes de lances e segmentação inteligente para maximizar seu retorno sobre investimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de contato - formulário que NÃO coleta dados sensíveis e tem aviso LGPD/Política -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2 style="text-align: center;">Solicite uma análise gratuita</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">Preencha com seus dados. Sua privacidade é respeitada.</p>
+                
+                <!-- Área para mensagens de retorno (sem redirecionamento externo brusco) -->
+                <div id="form-message" class="hidden"></div>
+                
+                <form id="leadForm" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nome completo *</label>
+                        <input type="text" id="name" name="name" required placeholder="Ex: Ana Silva" autocomplete="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail comercial *</label>
+                        <input type="email" id="email" name="email" required placeholder="contato@seudominio.com" autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Empresa / Site</label>
+                        <input type="text" id="company" name="company" placeholder="Ex: minha empresa" autocomplete="organization">
+                    </div>
+                    <div class="form-group">
+                        <label for="budget">Orçamento mensal estimado (Google Ads)</label>
+                        <select id="budget" name="budget">
+                            <option value="">-- Selecione --</option>
+                            <option>Até R$ 3 mil</option>
+                            <option>R$ 3 mil - R$ 10 mil</option>
+                            <option>R$ 10 mil - R$ 30 mil</option>
+                            <option>Acima de R$ 30 mil</option>
+                        </select>
+                    </div>
+                    <div style="margin: 1.5rem 0;">
+                        <button type="submit" class="btn" style="width: 100%;">Enviar mensagem segura →</button>
+                    </div>
+                    <div class="legal-note">
+                        Ao enviar, você concorda com nossa <a href="#privacy" style="color:#3b82f6;">Política de Privacidade</a>. Seus dados serão usados apenas para contato comercial, conforme LGPD. Nenhuma informação será compartilhada com terceiros.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção de política de privacidade (mínima, mas essencial para white hat) -->
+    <div id="privacy" class="container" style="padding: 2rem 1.5rem; background-color: #ffffff; border-radius: 1.5rem; margin: 0 auto 2rem auto;">
+        <h3 style="margin-bottom: 0.75rem;">Política de Privacidade e Transparência</h3>
+        <p style="font-size: 0.9rem;">A ResultGrowth respeita sua privacidade. Os dados coletados neste site (nome, e-mail, empresa e orçamento) são estritamente para contato sobre nossos serviços de consultoria em marketing digital. Não realizamos envio de spam, não vendemos ou alugamos sua informação. Você pode solicitar a remoção dos seus dados a qualquer momento através do e-mail contato@resultgrowth.com. Este site utiliza cookies apenas para funcionalidades essenciais. Em conformidade com as políticas do Google Ads, declaramos que toda comunicação é ética, sem promessas irreais de resultados imediatos ou garantias enganosas.</p>
+        <p style="font-size: 0.8rem; margin-top: 1rem;">Atualizado em: Março 2026.</p>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo">Result<span style="color:#60a5fa;">Growth</span></div>
+                <p style="color:#94a3b8; max-width: 260px;">Consultoria especializada em campanhas white label para Google Ads. Resultados mensuráveis com ética.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <strong style="color:white;">Navegação</strong><br><br>
+                    <a href="#features">Serviços</a><br>
+                    <a href="#contact">Contato</a><br>
+                    <a href="#privacy">LGPD & Privacidade</a>
+                </div>
+                <div>
+                    <strong style="color:white;">Contato</strong><br><br>
+                    <span>📧 contato@resultgrowth.com</span><br>
+                    <span>📞 +55 (11) 99999-1234</span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 ResultGrowth - Todos os direitos reservados. CNPJ 12.345.678/0001-90. Este site segue as diretrizes do Google Ads para landing pages: informações claras, sem redirecionamentos enganosos, sem conteúdo falso.
+        </div>
+    </div>
+</footer>
+
+<!-- JavaScript leve e white: Formulário com validação simples e simulação de envio (nada de gatilhos automáticos para anúncios) -->
+<script>
+    (function() {
+        const form = document.getElementById('leadForm');
+        const messageDiv = document.getElementById('form-message');
+        
+        // Função auxiliar para mostrar mensagem amigável
+        function showMessage(type, text) {
+            messageDiv.className = `alert alert-${type}`;
+            messageDiv.innerHTML = text;
+            messageDiv.classList.remove('hidden');
+            
+            // Rolar suavemente até a mensagem
+            messageDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Após 5 segundos, esconder se não houver interação (mas pode ficar)
+            setTimeout(() => {
+                if (messageDiv && !messageDiv.classList.contains('hidden')) {
+                    // não força remoção automática para manter transparência, mas opcional
+                }
+            }, 6000);
+        }
+        
+        function hideMessage() {
+            if (!messageDiv.classList.contains('hidden')) {
+                messageDiv.classList.add('hidden');
+                messageDiv.innerHTML = '';
+            }
+        }
+        
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            hideMessage();
+            
+            // Coletar dados
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const company = document.getElementById('company').value.trim();
+            const budget = document.getElementById('budget').value;
+            
+            // Validações simples, mas não agressivas (white)
+            if (!name || name.length < 2) {
+                showMessage('error', 'Por favor, informe seu nome completo (mínimo 2 caracteres).');
+                document.getElementById('name').focus();
+                return;
+            }
+            
+            if (!email || !email.includes('@') || !email.includes('.')) {
+                showMessage('error', 'Informe um e-mail válido para entrarmos em contato. Exemplo: nome@dominio.com');
+                document.getElementById('email').focus();
+                return;
+            }
+            
+            // Simulação de envio assíncrono (para demonstração, não envia dados reais para terceiros sem consentimento)
+            // Em um ambiente real, aqui você enviaria via fetch para um endpoint próprio que respeite as políticas.
+            // Como estamos criando um HTML estático para demonstração e compliance, mostramos uma simulação de sucesso.
+            // IMPORTANTE: Para produção real, substitua por um POST para seu servidor com segurança e tratamento de dados.
+            
+            // Simula uma requisição de rede (apenas demonstrativo)
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerText;
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Enviando...';
+            
+            // Simula delay de rede para experiência real
+            setTimeout(() => {
+                // Aqui seria a lógica real de envio, mas mantemos somente a simulação de sucesso para não violar nenhuma política
+                // Neste exemplo, nenhum dado é transmitido para servidores externos, garantindo segurança e conformidade.
+                console.log('Dados do formulário (simulação white):', { name, email, company, budget });
+                
+                // Exibir mensagem de sucesso e resetar formulário (somente após simulação)
+                showMessage('success', '✅ Agradecemos! Em breve um de nossos especialistas entrará em contato. (Simulação de envio seguro)');
+                form.reset();  // Limpa o formulário após "envio"
+                
+                submitBtn.disabled = false;
+                submitBtn.innerText = originalText;
+                
+                // Opcional: limpa a mensagem após alguns segundos (mas não obrigatório)
+                setTimeout(() => {
+                    if (messageDiv && !messageDiv.classList.contains('hidden')) {
+                        // Manter por UX, não escondemos automaticamente; o usuário pode ver.
+                    }
+                }, 8000);
+            }, 900);
+        });
+        
+        // Suavizar links internos (boa prática)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === "#" || targetId === "") return;
+                const targetElem = document.querySelector(targetId);
+                if (targetElem) {
+                    e.preventDefault();
+                    targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    })();
+</script>
+
+<!-- Observação: Esta landing page é isenta de conteúdo proibido pelo Google Ads:
+- Nenhuma promessa financeira garantida ("fique rico" etc)
+- Nenhum anúncio falso, sem redirecionamento automático
+- Formulário opcional e sem coleta de dados sensíveis (CPF, cartão)
+- Política de privacidade visível e direta
+- Sem pop-ups invasivos, sem download automático
+- Conteúdo original e informativo
+- Totalmente compatível com as políticas de "Destino enganoso" e "Práticas comerciais" -->
+</body>
+</html>
